@@ -1,0 +1,41 @@
+{
+  "name": "pharma-trace-chaincode",
+  "version": "1.0.0",
+  "description": "Pharma trace chaincode (TypeScript)",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "build:watch": "tsc -w",
+    "start": "set -x && fabric-chaincode-node start",
+    "lint": "eslint src",
+    "pretest": "npm run lint",
+    "package": "npm run build && npm shrinkwrap"
+  },
+  "engineStrict": true,
+  "keywords": [
+    "fabric",
+    "chaincode",
+    "typescript"
+  ],
+  "author": "Marcelo Dussel",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tsconfig/node24": "^24.0.4",
+    "@types/node": "^24.13.2",
+    "eslint": "^10.5.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
+  },
+  "dependencies": {
+    "fabric-contract-api": "~2.5",
+    "fabric-shim": "~2.5",
+    "json-stringify-deterministic": "^1.0.13",
+    "sort-keys-recursive": "^2.1.10"
+  }
+}

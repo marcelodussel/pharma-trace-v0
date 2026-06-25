@@ -1,0 +1,26 @@
+[
+ {
+   "name": "Org2MSPPrivateCollection",
+   "policy": "OR('Org2MSP.member')",
+   "requiredPeerCount": 0,
+   "maxPeerCount": 1,
+   "blockToLive":0,
+   "memberOnlyRead": true,
+   "memberOnlyWrite": false,
+   "endorsementPolicy": {
+     "signaturePolicy": "OR('Org2MSP.member')"
+   }
+  },
+  {
+    "name": "Org3MSPPrivateCollection",
+    "policy": "OR('Org3MSP.member')",
+    "requiredPeerCount": 0,
+    "maxPeerCount": 1,
+    "blockToLive":0,
+    "memberOnlyRead": true,
+    "memberOnlyWrite": false,
+    "endorsementPolicy": {
+      "signaturePolicy": "OR('Org3MSP.member')"
+    }
+  }
+]
